@@ -116,7 +116,7 @@ Make drag items.
 
 <details>
     <summary>Syntax</summary>
-    <pre>[make] drag from %itemstack% to %itemstack% in (square|cicrle|(column|row) %integer%) [(named %-string%|from [name] %-string% to %-string%)] [[for] %-integer% time[s]] [round trip] [with %-timespan% cooldown [between animations]] (for|to) %players%</pre>
+    <pre>[make] drag from %itemstack% to %itemstack% in (square|cicrle|(column|row) %integer%) [named %-string%] [[for] %-integer% time[s]] [round trip] [with %-timespan% cooldown [between animations]] (for|to) %players%</pre>
 </details>
 
 <details>
