@@ -4,6 +4,7 @@ __**To do list before upload:**__
 
 All:
 * [ ] add news features
+
 In the touch effect:
 * [ ] Correct inside row
 * [ ] Correct outside column
