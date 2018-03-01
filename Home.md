@@ -13,4 +13,4 @@ In the drag effect:
  * [ ] Implement number of times
  * [ ] Implement round trip
 
- [ ] add news features
+ * [ ] add news features
