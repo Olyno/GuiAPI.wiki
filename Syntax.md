@@ -137,3 +137,90 @@ Make drag items.
         </tr>
     </tbody>
 </table>
+
+<h3>Touch animation</h3>
+
+Make a touch effect.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>[make] touch [effect] with %itemstack% [named %-string%] with (outside column|inside column|inside row|outside row|inside cross|outside cross|point) [direction] and start [from] slot %integer% [[for] %-integer% times] [round trip] [with %-timespan% cooldown [between animation[s]] (for|to) %players%</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>make touch effect with stone with inside row direction and start from slot {_s} with 1 ticks cooldown to player</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+    </tbody>
+</table>
+
+<h2>Expressions</h2>
+<h3>Clicked row</h3>
+
+Return clicked row.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>[GuiAPI] clicked row</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>on inventory click:
+	set {_row} to clicked row</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
+        </tr>
+    </tbody>
+</table>
+
+<h3>Clicked slot</h3>
+
+Return clicked slot.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>[GuiAPI] clicked slot</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>on inventory click:
+	set {_row} to clicked slot</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
+        </tr>
+    </tbody>
+</table>
