@@ -7,9 +7,9 @@ All:
 * [ ] Implement circles code
 
 In the [touch](https://github.com/AlexLew95/GuiAPI/wiki/Syntax#touch-animation) effect:
-* [ ] Correct inside row
+* [x] Correct inside row
 * [ ] Correct outside column
-* [ ] Correct cross outside and inside
+* [ ] Correct outside and inside cross
 * [ ] Implement squares
 * [x] Implement number of times
 * [ ] Implement round trip
