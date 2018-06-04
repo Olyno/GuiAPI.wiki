@@ -1,11 +1,11 @@
 <h2>Simple</h2>
 <h3>Stop stuck inventory</h3>
 
-Stop stuck current inventory of a player.
+Stop stuck or without click effect from current inventory of a player.
 
 <details>
     <summary>Syntax</summary>
-    <pre>stop stuck inventory of %player%</pre>
+    <pre>stop (stuck inventory|without click [effect]) of %player%</pre>
 </details>
 
 <details>
