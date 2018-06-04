@@ -1,31 +1,4 @@
 <h2>Simple</h2>
-<h3>Stop stuck inventory</h3>
-
-Stop stuck or without click effect from current inventory of a player.
-
-<details>
-    <summary>Syntax</summary>
-    <pre>stop (stuck inventory|without click [effect]) of %player%</pre>
-</details>
-
-<details>
-    <summary>Example</summary>
-    <pre>stop stuck inventory of player</pre>
-</details>
-
-<table>
-    <tbody>
-        <tr>
-            <th>
-                <div title="Since which version it was added.">Since</div>
-            </th>
-            <td>1.0.0</td>
-            <th>
-                <div title="Type of this syntax.">Effect</div>
-            </th>
-        </tr>
-    </tbody>
-</table>
 
 <h3>Simple Square</h3>
 
@@ -159,6 +132,35 @@ Make a touch effect.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>0.0.1</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+    </tbody>
+</table>
+
+<h2>Utilities</h2>
+<h3>Stop stuck/without click effect</h3>
+
+Stop stuck or without click effect from current inventory of a player.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>stop (stuck inventory|without click [effect]) of %player%</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>stop stuck inventory of player</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.0.0</td>
             <th>
                 <div title="Type of this syntax.">Effect</div>
             </th>
