@@ -5,7 +5,7 @@ Make a simple square.
 
 <details>
     <summary>Syntax</summary>
-    <pre>[make] [a] square of %itemstack% [named %-string%] (for|to) %players%</pre>
+    <pre>[make] [a] square of %itemstack% [named %-string%] (for|to) %players% [without click [effect]] [[and] stuck inventory]</pre>
 </details>
 
 <details>
@@ -19,7 +19,7 @@ Make a simple square.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>0.0.1</td>
             <th>
                 <div title="Type of this syntax.">Effect</div>
             </th>
@@ -33,7 +33,7 @@ Make a simple circle.
 
 <details>
     <summary>Syntax</summary>
-    <pre>[make] [a] circle of %itemstack% [named %-string%] (for|to) %players%</pre>
+    <pre>[make] [a] circle of %itemstack% [named %-string%] (for|to) %players% [without click [effect]] [[and] stuck inventory]</pre>
 </details>
 
 <details>
@@ -47,7 +47,7 @@ Make a simple circle.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>0.0.1</td>
             <th>
                 <div title="Type of this syntax.">Effect</div>
             </th>
@@ -60,7 +60,7 @@ Make a simple row.
 
 <details>
     <summary>Syntax</summary>
-    <pre>[make] row %integer% of %itemstack% [named %-string%] (for|to) %players%</pre>
+    <pre>[make] row %integer% of %itemstack% [named %-string%] (for|to) %players% [without click [effect]] [[and] stuck inventory]</pre>
 </details>
 
 <details>
@@ -74,7 +74,7 @@ Make a simple row.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>0.0.1</td>
             <th>
                 <div title="Type of this syntax.">Effect</div>
             </th>
@@ -87,7 +87,7 @@ Make a simple row.
 
 <details>
     <summary>Syntax</summary>
-    <pre>[make] column %integer% of %itemstack% [named %-string%] (for|to) %players%</pre>
+    <pre>[make] column %integer% of %itemstack% [named %-string%] (for|to) %players% [without click [effect]] [[and] stuck inventory]</pre>
 </details>
 
 <details>
@@ -101,7 +101,7 @@ Make a simple row.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>0.0.1</td>
             <th>
                 <div title="Type of this syntax.">Effect</div>
             </th>
@@ -116,7 +116,7 @@ Make drag items.
 
 <details>
     <summary>Syntax</summary>
-    <pre>[make] drag from %itemstack% to %itemstack% in (square|cicrle|(column|row) %integer%) [named %-string%] [[for] %-integer% time[s]] [round trip] [with %-timespan% cooldown [between animations]] (for|to) %players%</pre>
+    <pre>[make] drag from %itemstack% to %itemstack% in (square|cicrle|(column|row) %integer%) [named %-string%] [[for] %-integer% time[s]] [round trip] [with %-timespan% cooldown [between animations]] (for|to) %players% [without click [effect]] [[and] stuck inventory]</pre>
 </details>
 
 <details>
@@ -130,7 +130,7 @@ Make drag items.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>0.0.1</td>
             <th>
                 <div title="Type of this syntax.">Effect</div>
             </th>
@@ -144,7 +144,7 @@ Make a touch effect.
 
 <details>
     <summary>Syntax</summary>
-    <pre>[make] touch [effect] with %itemstack% [named %-string%] with (outside column|inside column|inside row|outside row|inside cross|outside cross|point) [direction] and start [from] slot %integer% [[for] %-integer% times] [round trip] [with %-timespan% cooldown [between animation[s]] (for|to) %players%</pre>
+    <pre>[make] touch [effect] with %itemstack% [named %-string%] with (outside column|inside column|inside row|outside row|inside cross|outside cross|point) [direction] and start [from] slot %integer% [[for] %-integer% times] [round trip] [with %-timespan% cooldown [between animation[s]] (for|to) %players% [without click [effect]] [[and] stuck inventory]</pre>
 </details>
 
 <details>
@@ -158,7 +158,7 @@ Make a touch effect.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>0.0.1</td>
             <th>
                 <div title="Type of this syntax.">Effect</div>
             </th>
@@ -188,7 +188,7 @@ Return clicked row.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>0.0.1</td>
             <th>
                 <div title="Type of this syntax.">Expression</div>
             </th>
@@ -217,7 +217,7 @@ Return clicked slot.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>0.0.1</td>
             <th>
                 <div title="Type of this syntax.">Expression</div>
             </th>
