@@ -55,34 +55,6 @@ Make a simple square.
     </tbody>
 </table>
 
-<h3>Simple Circle</h3>
-
-Make a simple circle.
-
-<details>
-    <summary>Syntax</summary>
-    <pre>[make] [a] circle of %itemstack% [named %-string%] (for|to) %players% [without click [effect]] [[and] stuck inventory]</pre>
-</details>
-
-<details>
-    <summary>Example</summary>
-    <pre>make a circle of stone named "test" to player</pre>
-</details>
-
-<table>
-    <tbody>
-        <tr>
-            <th>
-                <div title="Since which version it was added.">Since</div>
-            </th>
-            <td>0.0.1</td>
-            <th>
-                <div title="Type of this syntax.">Effect</div>
-            </th>
-        </tr>
-    </tbody>
-</table>
-
 <h3>Simple Row</h3>
 Make a simple row.
 
